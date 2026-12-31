@@ -1,4 +1,4 @@
-name: 작업
+name: 기타 작업
 description: 리팩터링, 설정, 문서, 테스트처럼 기능·버그가 아닌 작업을 등록합니다.
 body:
   - type: markdown
