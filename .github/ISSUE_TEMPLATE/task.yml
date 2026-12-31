@@ -1,0 +1,23 @@
+name: 작업
+description: 리팩터링, 설정, 문서, 테스트처럼 기능·버그가 아닌 작업을 등록합니다.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        제목은 `refactor:`, `chore:`, `docs:`, `test:` 중 맞는 접두어로 시작해 주세요.
+  - type: textarea
+    id: tasks
+    attributes:
+      label: 작업 내용
+      description: 할 일을 체크리스트로 적어 주세요.
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: 배경
+      description: 이 작업이 왜 필요한지 적어 주세요.
+    validations:
+      required: false
